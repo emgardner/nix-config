@@ -54,5 +54,6 @@
     nmap
     tcpdump
     usbutils
+    t3code
   ];
 }
