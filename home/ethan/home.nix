@@ -16,6 +16,7 @@
     ../common/git.nix
     ../common/tmux.nix
     ../common/ssh.nix
+    ../common/rex.nix
   ];
 
   programs.home-manager.enable = true;

@@ -22,6 +22,7 @@
 
   users.users.ethang = {
     isNormalUser = true;
+    linger = true;
     description = "Ethan Gardner";
     extraGroups = ["networkmanager" "wheel" "docker" "dialout"];
     shell = pkgs.zsh;
